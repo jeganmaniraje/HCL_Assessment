@@ -9,7 +9,7 @@ A repository for tracking and storing solutions to HCL training practice assignm
 | # | Assessment / Assignment | Topics Covered | Questions | Tech / Environment | Directory / Reference |
 |---|---|---|---|---|---|
 | 1 | **Core Java Checkpoint – OOPS Design** | Classes, Objects, Encapsulation, Inheritance, Abstraction, Interfaces, Overriding, Overloading, Runtime Polymorphism | 10 | Java (`javac` / `java`) | [`CORE JAVA OOPS/`](./CORE%20JAVA%20OOPS) · [Detailed Guide](./Docs/README.md) |
-| 2 | **Git Scenario-Based Assessment** | Git Fundamentals, Branching, Merging, Rebasing, Conflict Resolution | 20 | Git 2.28+ (Bash CLI) | [Assignment 2 Doc](./Docs/Assignment_2_%20Git_Scenario_Based_Assessment.docx) |
+| 2 | **Git Scenario-Based Assessment** | Git Fundamentals, Branching, Merging, Rebasing, Conflict Resolution | 20 | Git 2.28+ (Bash CLI) | [`GIT/`](./GIT) · [Assignment 2 Doc](./Docs/Assignment_2_%20Git_Scenario_Based_Assessment.docx) |
 | 3 | **SQL Practice Assignment** | `CREATE TABLE`, `INSERT INTO`, `SELECT`, `UPDATE`, Joins & Aggregations | 45 | MySQL 8.0+ | [Assignment 3 Doc](./Docs/Assignment%20_3%20_SQL_Practice_Assignment%20(1).docx) |
 
 ---
@@ -29,6 +29,10 @@ HCL-Assignments/
 │   ├── assignment_8/        # Online Course Fee Calculation
 │   ├── assignment_9/        # Hospital Billing System
 │   └── assignment_10/       # E-Commerce Product Pricing
+├── GIT/                     # Assignment 2 solutions (Q1–Q20)
+│   ├── README.md            # Index & concept summary for Git Scenario-Based Assessment
+│   ├── Part_1_Git_Fundamentals.md  # Q1–Q10 solutions
+│   └── Part_2_Branching_Merging.md # Q11–Q20 solutions
 ├── Docs/                    # Official assignment specifications & notes
 │   ├── Assessment 1 – Core Java Checkpoint – OOPS Design.docx
 │   ├── Assignment_2_ Git_Scenario_Based_Assessment.docx
@@ -71,12 +75,12 @@ java Main
 
 ## 2. Assignment 2 – Git Scenario-Based Assessment
 
-20 scenario-based Git command-line exercises assuming **Git 2.28+**, a bash-style terminal, `main` as the default branch, and `origin` as the remote.
+20 scenario-based Git command-line exercises assuming **Git 2.28+**, a bash-style terminal, `main` as the default branch, and `origin` as the remote. See [`GIT/README.md`](./GIT/README.md) for the full question index.
 
-| Part | Topics Covered | Questions | Count |
-|---|---|---|---|
-| **Part 1** | **Git Fundamentals**: `init`, `clone`, `add`, `commit`, `push`, `pull`, `.gitignore`, removing tracked secrets, SSH setup, amending commits | Q1 – Q10 | 10 |
-| **Part 2** | **Branching and Merging**: Creating/renaming/deleting branches, fast-forward & no-fast-forward merges, conflict resolution, `merge --abort`, `rebase`, shared-branch workflows | Q11 – Q20 | 10 |
+| Part | Topics Covered | Questions | Count | Solutions |
+|---|---|---|---|---|
+| **Part 1** | **Git Fundamentals**: `init`, `clone`, `add`, `commit`, `push`, `pull`, `.gitignore`, removing tracked secrets, SSH setup, amending commits | Q1 – Q10 | 10 | [`Part_1_Git_Fundamentals.md`](./GIT/Part_1_Git_Fundamentals.md) |
+| **Part 2** | **Branching and Merging**: Creating/renaming/deleting branches, fast-forward & no-fast-forward merges, conflict resolution, `merge --abort`, `rebase`, shared-branch workflows | Q11 – Q20 | 10 | [`Part_2_Branching_Merging.md`](./GIT/Part_2_Branching_Merging.md) |
 
 ---
 
