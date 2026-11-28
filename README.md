@@ -10,7 +10,7 @@ A repository for tracking and storing solutions to HCL training practice assignm
 |---|---|---|---|---|---|
 | 1 | **Core Java Checkpoint – OOPS Design** | Classes, Objects, Encapsulation, Inheritance, Abstraction, Interfaces, Overriding, Overloading, Runtime Polymorphism | 10 | Java (`javac` / `java`) | [`CORE JAVA OOPS/`](./CORE%20JAVA%20OOPS) · [Detailed Guide](./Docs/README.md) |
 | 2 | **Git Scenario-Based Assessment** | Git Fundamentals, Branching, Merging, Rebasing, Conflict Resolution | 20 | Git 2.28+ (Bash CLI) | [`GIT/`](./GIT) · [Assignment 2 Doc](./Docs/Assignment_2_%20Git_Scenario_Based_Assessment.docx) |
-| 3 | **SQL Practice Assignment** | `CREATE TABLE`, `INSERT INTO`, `SELECT`, `UPDATE`, Joins & Aggregations | 45 | MySQL 8.0+ | [Assignment 3 Doc](./Docs/Assignment%20_3%20_SQL_Practice_Assignment%20(1).docx) |
+| 3 | **SQL Practice Assignment** | `CREATE TABLE`, `INSERT INTO`, `SELECT`, `UPDATE`, Joins & Aggregations | 45 | MySQL 8.0+ | [`SQL/`](./SQL) · [Assignment 3 Doc](./Docs/Assignment%20_3%20_SQL_Practice_Assignment%20(1).docx) |
 
 ---
 
@@ -32,6 +32,9 @@ HCL-Assignments/
 ├── GIT/                     # Assignment 2 command-only solutions (assignment_1.txt – assignment_20.txt)
 │   ├── README.md            # Index for Git Scenario-Based Assessment
 │   └── assignment_1.txt .. assignment_20.txt
+├── SQL/                     # Assignment 3 MySQL solutions (assignment_1.sql – assignment_45.sql)
+│   ├── README.md            # Comprehensive index for SQL Practice Assignment
+│   └── assignment_1.sql .. assignment_45.sql
 ├── Docs/                    # Official assignment specifications & notes
 │   ├── Assessment 1 – Core Java Checkpoint – OOPS Design.docx
 │   ├── Assignment_2_ Git_Scenario_Based_Assessment.docx
@@ -85,15 +88,15 @@ java Main
 
 ## 3. Assignment 3 – SQL Practice Assignment
 
-45 SQL exercises using **MySQL 8.0+** syntax across five progressive parts:
+45 SQL exercises using **MySQL 8.0+** syntax across five progressive parts. See [`SQL/README.md`](./SQL/README.md) for the complete question index, schemas, and details.
 
-| Part | Topic | Questions | Count |
-|---|---|---|---|
-| **Part 1** | `CREATE TABLE` (constraints, primary/foreign keys, defaults, checks) | Q1 – Q10 | 10 |
-| **Part 2** | `INSERT INTO` (single & multi-row inserts, relational data) | Q11 – Q15 | 5 |
-| **Part 3** | `SELECT` with `WHERE`, `IN`, `BETWEEN`, and `LIKE` | Q16 – Q25 | 10 |
-| **Part 4** | `UPDATE` (conditional updates, arithmetic updates, multi-condition updates) | Q26 – Q35 | 10 |
-| **Part 5** | Joins and Aggregations (`INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL JOIN` equivalent via `UNION`, `GROUP BY`, `COUNT`, `SUM`, `AVG`, `HAVING`) | Q36 – Q45 | 10 |
+| Part | Topic | Questions | Count | Solutions |
+|---|---|---|---|---|
+| **Part 1** | `CREATE TABLE` (constraints, primary/foreign keys, defaults, checks) | Q1 – Q10 | 10 | [`assignment_1.sql`](./SQL/assignment_1.sql) – [`assignment_10.sql`](./SQL/assignment_10.sql) |
+| **Part 2** | `INSERT INTO` (single & multi-row inserts, relational data) | Q11 – Q15 | 5 | [`assignment_11.sql`](./SQL/assignment_11.sql) – [`assignment_15.sql`](./SQL/assignment_15.sql) |
+| **Part 3** | `SELECT` with `WHERE`, `IN`, `BETWEEN`, and `LIKE` | Q16 – Q25 | 10 | [`assignment_16.sql`](./SQL/assignment_16.sql) – [`assignment_25.sql`](./SQL/assignment_25.sql) |
+| **Part 4** | `UPDATE` (conditional updates, arithmetic updates, multi-condition updates) | Q26 – Q35 | 10 | [`assignment_26.sql`](./SQL/assignment_26.sql) – [`assignment_35.sql`](./SQL/assignment_35.sql) |
+| **Part 5** | Joins and Aggregations (`INNER JOIN`, `LEFT JOIN`, `RIGHT JOIN`, `FULL JOIN` equivalent via `UNION`, `GROUP BY`, `COUNT`, `SUM`, `AVG`, `HAVING`) | Q36 – Q45 | 10 | [`assignment_36.sql`](./SQL/assignment_36.sql) – [`assignment_45.sql`](./SQL/assignment_45.sql) |
 
 ---
 
