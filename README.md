@@ -29,10 +29,9 @@ HCL-Assignments/
 │   ├── assignment_8/        # Online Course Fee Calculation
 │   ├── assignment_9/        # Hospital Billing System
 │   └── assignment_10/       # E-Commerce Product Pricing
-├── GIT/                     # Assignment 2 solutions (Q1–Q20)
-│   ├── README.md            # Index & concept summary for Git Scenario-Based Assessment
-│   ├── Part_1_Git_Fundamentals.md  # Q1–Q10 solutions
-│   └── Part_2_Branching_Merging.md # Q11–Q20 solutions
+├── GIT/                     # Assignment 2 command-only solutions (assignment_1.txt – assignment_20.txt)
+│   ├── README.md            # Index for Git Scenario-Based Assessment
+│   └── assignment_1.txt .. assignment_20.txt
 ├── Docs/                    # Official assignment specifications & notes
 │   ├── Assessment 1 – Core Java Checkpoint – OOPS Design.docx
 │   ├── Assignment_2_ Git_Scenario_Based_Assessment.docx
@@ -79,8 +78,8 @@ java Main
 
 | Part | Topics Covered | Questions | Count | Solutions |
 |---|---|---|---|---|
-| **Part 1** | **Git Fundamentals**: `init`, `clone`, `add`, `commit`, `push`, `pull`, `.gitignore`, removing tracked secrets, SSH setup, amending commits | Q1 – Q10 | 10 | [`Part_1_Git_Fundamentals.md`](./GIT/Part_1_Git_Fundamentals.md) |
-| **Part 2** | **Branching and Merging**: Creating/renaming/deleting branches, fast-forward & no-fast-forward merges, conflict resolution, `merge --abort`, `rebase`, shared-branch workflows | Q11 – Q20 | 10 | [`Part_2_Branching_Merging.md`](./GIT/Part_2_Branching_Merging.md) |
+| **Part 1** | **Git Fundamentals**: `init`, `clone`, `add`, `commit`, `push`, `pull`, `.gitignore`, removing tracked secrets, SSH setup, amending commits | Q1 – Q10 | 10 | [`assignment_1.txt`](./GIT/assignment_1.txt) – [`assignment_10.txt`](./GIT/assignment_10.txt) |
+| **Part 2** | **Branching and Merging**: Creating/renaming/deleting branches, fast-forward & no-fast-forward merges, conflict resolution, `merge --abort`, `rebase`, shared-branch workflows | Q11 – Q20 | 10 | [`assignment_11.txt`](./GIT/assignment_11.txt) – [`assignment_20.txt`](./GIT/assignment_20.txt) |
 
 ---
 
