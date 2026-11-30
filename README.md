@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HCL Practice Assignments
 
 A repository for tracking and storing solutions to HCL training practice assignments and checkpoint assessments across **Core Java (OOPS)**, **Git**, and **SQL (MySQL 8.0+)**.
@@ -106,3 +107,6 @@ java Main
 - [Assignment 2 – Git Scenario-Based Assessment](./Docs/Assignment_2_%20Git_Scenario_Based_Assessment.docx)
 - [Assignment 3 – SQL Practice Assignment](./Docs/Assignment%20_3%20_SQL_Practice_Assignment%20(1).docx)
 - [Core Java OOPS Study Guide](./Docs/README.md)
+=======
+# HCL_Assessment
+>>>>>>> origin/main
